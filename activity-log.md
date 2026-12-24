@@ -42,3 +42,4 @@ Automated daily development activity. Each line is one commit.
 - 2026-12-24T12:01:51Z — Idempotent scripts are kind to the next run.
 - 2026-12-24T13:03:22Z — A branch is cheaper than a regret.
 - 2026-12-24T14:00:05Z — The simplest thing that could work is a fine start.
+- 2026-12-24T14:52:01Z — Write the README you wish you'd found.
