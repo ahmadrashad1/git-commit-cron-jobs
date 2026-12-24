@@ -19,3 +19,4 @@ Automated daily development activity. Each line is one commit.
 - 2026-12-24T13:56:03Z — Document the why; the code already shows the how.
 - 2026-12-24T14:50:38Z — Backups you haven't restored are just hopes.
 - 2026-12-24T15:44:21Z — Secrets belong in a vault, never in a commit.
+- 2026-12-24T16:43:17Z — Idempotent scripts are kind to the next run.
