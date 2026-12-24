@@ -18,3 +18,4 @@ Automated daily development activity. Each line is one commit.
 - 2026-12-24T13:04:59Z — Small functions are easier to test than big ones.
 - 2026-12-24T13:56:03Z — Document the why; the code already shows the how.
 - 2026-12-24T14:50:38Z — Backups you haven't restored are just hopes.
+- 2026-12-24T15:44:21Z — Secrets belong in a vault, never in a commit.
