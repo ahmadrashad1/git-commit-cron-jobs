@@ -32,3 +32,4 @@ Automated daily development activity. Each line is one commit.
 - 2026-12-24T02:48:44Z — Document the why; the code already shows the how.
 - 2026-12-24T03:51:18Z — A branch is cheaper than a regret.
 - 2026-12-24T04:45:46Z — Logs you can't grep are logs you won't read.
+- 2026-12-24T05:42:00Z — Rollbacks should be as rehearsed as deploys.
