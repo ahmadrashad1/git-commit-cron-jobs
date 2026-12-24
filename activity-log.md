@@ -22,3 +22,4 @@ Automated daily development activity. Each line is one commit.
 - 2026-12-24T16:43:17Z — Idempotent scripts are kind to the next run.
 - 2026-12-24T17:40:45Z — Delete dead code; version control remembers it.
 - 2026-12-24T18:35:18Z — Logs you can't grep are logs you won't read.
+- 2026-12-24T19:31:55Z — Measure before you optimize.
