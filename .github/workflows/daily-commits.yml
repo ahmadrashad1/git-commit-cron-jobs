@@ -1,0 +1,44 @@
+name: daily-commits
+
+# Runs once a day in GitHub's cloud and creates 20-30 commits in THIS
+# repository only. It never touches any other repository.
+#
+# Schedule: 04:00 UTC == 09:00 Pakistan time (PKT, UTC+5).
+# GitHub cron runs on UTC and may be delayed a few minutes at peak times.
+on:
+  schedule:
+    - cron: "0 4 * * *"
+  workflow_dispatch: {}   # lets you run it manually from the Actions tab
+
+# Only permission needed: write commits back to this repo.
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-commits
+  cancel-in-progress: false
+
+jobs:
+  commit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out this repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Create the day's commits
+        env:
+          MIN_COMMITS: "20"
+          MAX_COMMITS: "30"
+          # Your GitHub noreply email — makes commits count on your
+          # contribution graph without exposing a personal email address.
+          GIT_NAME: "ahmadrashad1"
+          GIT_EMAIL: "141754266+ahmadrashad1@users.noreply.github.com"
+        run: |
+          chmod +x scripts/make-commits.sh
+          ./scripts/make-commits.sh
+
+      - name: Push commits
+        run: git push origin HEAD:${{ github.ref_name }}

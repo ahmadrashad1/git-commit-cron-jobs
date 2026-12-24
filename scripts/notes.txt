@@ -1,0 +1,25 @@
+Prefer clear names over clever ones.
+Small functions are easier to test than big ones.
+A failing test you haven't read is not a passing test.
+Commit messages are notes to your future self.
+Delete dead code; version control remembers it.
+Make the change easy, then make the easy change.
+Explicit is better than implicit.
+Read the error message before changing anything.
+Cache invalidation is still hard.
+A branch is cheaper than a regret.
+Review your own diff before anyone else does.
+Logs you can't grep are logs you won't read.
+Automate the boring parts, keep the thinking parts.
+A good default saves a hundred decisions.
+Fail fast, fail loud, fail with context.
+Idempotent scripts are kind to the next run.
+Write the README you wish you'd found.
+Measure before you optimize.
+The simplest thing that could work is a fine start.
+Timeouts prevent hangs you can't explain later.
+Rollbacks should be as rehearsed as deploys.
+Secrets belong in a vault, never in a commit.
+A flaky test erodes trust in every test.
+Document the why; the code already shows the how.
+Backups you haven't restored are just hopes.
