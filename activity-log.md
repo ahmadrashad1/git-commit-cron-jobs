@@ -16,3 +16,4 @@ Automated daily development activity. Each line is one commit.
 - 2026-12-24T11:12:16Z — Automate the boring parts, keep the thinking parts.
 - 2026-12-24T12:00:28Z — A branch is cheaper than a regret.
 - 2026-12-24T13:04:59Z — Small functions are easier to test than big ones.
+- 2026-12-24T13:56:03Z — Document the why; the code already shows the how.
