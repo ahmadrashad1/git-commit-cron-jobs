@@ -49,3 +49,4 @@ Automated daily development activity. Each line is one commit.
 - 2026-12-24T18:34:45Z — Review your own diff before anyone else does.
 - 2026-12-24T19:25:15Z — Fail fast, fail loud, fail with context.
 - 2026-12-24T20:21:07Z — Fail fast, fail loud, fail with context.
+- 2026-12-24T21:15:06Z — Make the change easy, then make the easy change.
