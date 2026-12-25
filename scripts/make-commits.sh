@@ -27,6 +27,16 @@ cd "$(git rev-parse --show-toplevel)"
 if [[ -n "${GIT_NAME:-}" ]]; then git config user.name  "$GIT_NAME";  fi
 if [[ -n "${GIT_EMAIL:-}" ]]; then git config user.email "$GIT_EMAIL"; fi
 
+# Once-per-day guard: if the log already has entries dated today (UTC), a run
+# has already happened today, so do nothing. This makes the workflow safe to
+# trigger multiple times a day (fallback schedules, manual runs) without ever
+# producing two batches in one day.
+TODAY="$(date -u +%F)"
+if [[ -f "$LOG_FILE" ]] && grep -q "^- ${TODAY}T" "$LOG_FILE"; then
+  echo "Entries for ${TODAY} already exist in ${LOG_FILE}; nothing to do."
+  exit 0
+fi
+
 # Pick a randomized commit count in [MIN, MAX].
 span=$(( MAX_COMMITS - MIN_COMMITS + 1 ))
 if (( span < 1 )); then span=1; fi
