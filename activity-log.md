@@ -71,3 +71,4 @@ Automated daily development activity. Each line is one commit.
 - 2026-12-25T15:50:04Z — Review your own diff before anyone else does.
 - 2026-12-25T16:41:40Z — Small functions are easier to test than big ones.
 - 2026-12-25T17:39:36Z — Backups you haven't restored are just hopes.
+- 2026-12-25T18:35:09Z — Secrets belong in a vault, never in a commit.
