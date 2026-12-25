@@ -73,3 +73,4 @@ Automated daily development activity. Each line is one commit.
 - 2026-12-25T17:39:36Z — Backups you haven't restored are just hopes.
 - 2026-12-25T18:35:09Z — Secrets belong in a vault, never in a commit.
 - 2026-12-25T19:32:54Z — Timeouts prevent hangs you can't explain later.
+- 2026-12-25T20:21:46Z — Secrets belong in a vault, never in a commit.
