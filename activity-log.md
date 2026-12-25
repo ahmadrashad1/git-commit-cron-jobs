@@ -53,3 +53,4 @@ Automated daily development activity. Each line is one commit.
 - 2026-12-24T22:15:41Z — A failing test you haven't read is not a passing test.
 - 2026-12-24T23:04:38Z — Review your own diff before anyone else does.
 - 2026-12-25T01:03:41Z — Measure before you optimize.
+- 2026-12-25T01:56:51Z — Secrets belong in a vault, never in a commit.
