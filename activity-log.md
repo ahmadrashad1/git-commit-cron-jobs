@@ -64,3 +64,4 @@ Automated daily development activity. Each line is one commit.
 - 2026-12-25T09:15:19Z — Fail fast, fail loud, fail with context.
 - 2026-12-25T10:12:06Z — Logs you can't grep are logs you won't read.
 - 2026-12-25T11:14:32Z — Read the error message before changing anything.
+- 2026-12-25T12:07:42Z — Cache invalidation is still hard.
