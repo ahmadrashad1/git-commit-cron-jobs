@@ -62,3 +62,4 @@ Automated daily development activity. Each line is one commit.
 - 2026-12-25T07:32:01Z — Measure before you optimize.
 - 2026-12-25T08:19:46Z — Idempotent scripts are kind to the next run.
 - 2026-12-25T09:15:19Z — Fail fast, fail loud, fail with context.
+- 2026-12-25T10:12:06Z — Logs you can't grep are logs you won't read.
