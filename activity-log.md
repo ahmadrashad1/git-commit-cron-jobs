@@ -97,3 +97,4 @@ Automated daily development activity. Each line is one commit.
 - 2026-12-26T18:47:53Z — Write the README you wish you'd found.
 - 2026-12-26T19:54:57Z — Review your own diff before anyone else does.
 - 2026-12-26T20:57:56Z — Make the change easy, then make the easy change.
+- 2026-12-26T21:56:11Z — Idempotent scripts are kind to the next run.
