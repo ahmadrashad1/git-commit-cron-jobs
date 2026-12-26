@@ -85,3 +85,4 @@ Automated daily development activity. Each line is one commit.
 - 2026-12-26T06:21:16Z — Explicit is better than implicit.
 - 2026-12-26T07:27:17Z — Idempotent scripts are kind to the next run.
 - 2026-12-26T08:23:13Z — A good default saves a hundred decisions.
+- 2026-12-26T09:28:14Z — Small functions are easier to test than big ones.
