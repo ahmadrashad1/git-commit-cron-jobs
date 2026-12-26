@@ -87,3 +87,4 @@ Automated daily development activity. Each line is one commit.
 - 2026-12-26T08:23:13Z — A good default saves a hundred decisions.
 - 2026-12-26T09:28:14Z — Small functions are easier to test than big ones.
 - 2026-12-26T10:28:04Z — Timeouts prevent hangs you can't explain later.
+- 2026-12-26T11:34:46Z — Backups you haven't restored are just hopes.
